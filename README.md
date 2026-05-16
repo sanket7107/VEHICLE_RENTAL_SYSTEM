@@ -450,6 +450,13 @@ This project is licensed under the MIT License - see LICENSE file for details.
 7. **API Security**: Implement rate limiting and API authentication
 8. **Environment Variables**: Never commit `.env` files with real credentials
 
+### Secrets and Environment Variables
+
+- **Do not commit API keys or secrets.** Store secrets in environment variables or a secure secrets manager.
+- Example: set `HF_API_KEY` for the chatbot service and never hard-code it in `chatbot.php`.
+- Use the provided `.env.example` as a template and add a `.env` file locally. `.env` is excluded by `.gitignore`.
+- If a secret is accidentally committed, rotate it immediately and remove it from history (we can help with that).
+
 ## 📚 Documentation
 
 For detailed documentation:
