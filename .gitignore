@@ -1,0 +1,136 @@
+# Environment & Configuration
+.env
+.env.local
+.env.*.local
+*.ini
+settings.json
+
+# Database files
+*.sql
+database_backup/
+*.sqlite
+*.db
+
+# PHP Configuration
+php.ini
+.htaccess
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Operating System
+.DS_Store
+.env.local
+desktop.ini
+.Spotlight-V100
+.Trashes
+
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Logs & Temporary Files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# User Uploads (Keep structure but ignore content)
+uploads/user_photos/*
+uploads/user_documents/*
+uploads/provider_documents/*
+uploads/driver_documents/*
+!uploads/user_photos/.gitkeep
+!uploads/user_documents/.gitkeep
+!uploads/provider_documents/.gitkeep
+!uploads/driver_documents/.gitkeep
+
+# Node modules (if using any frontend build tools)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build & Dist
+dist/
+build/
+.cache/
+
+# Testing
+coverage/
+.pytest_cache/
+phpunit.xml
+
+# Composer
+vendor/
+composer.lock
+
+# OS Generated Files
+.AppleDouble
+.AppleDB
+.DS_Store
+Icon
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.fseventsd
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Session Files
+session_data/
+*.session
+
+# Cache
+cache/
+.cache/
+
+# Sensitive Application Files
+private_keys/
+keys/
+secrets/
+
+# Large files
+*.zip
+*.rar
+*.tar.gz
+
+# Fraud Detection Models (too large, regenerate on setup)
+fraud_detection_ml/__pycache__/
+fraud_detection_ml/venv/
+fraud_detection_ml/*.pkl
+
+# Exclude only - keep directory structure
+# Remove if you want to track empty directories
+!.gitkeep
